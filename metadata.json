@@ -1,0 +1,6 @@
+{
+  "name": "GMU Smart Campus Resource Hub",
+  "description": "Centralized campus resource booking, intelligent conflict negotiation, digital twin simulation, and utilization analytics for GM University, Davanagere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
